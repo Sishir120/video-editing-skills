@@ -1,0 +1,12 @@
+historical_name,canonical_name,status,provider,source_url,local_path,license,notes
+ffmpeg-skill,ffmpeg-skill,VERIFIED,kajisho5,https://github.com/kajisho5/ffmpeg-skill.git,%USERPROFILE%\.agents\skills\ffmpeg-skill,MIT,41 Python scripts + MCP server; whisper/parakeet optional missing
+openmotion-skill,openmotion,VERIFIED,nexu-io,https://github.com/nexu-io/openmotion.git,%USERPROFILE%\.agents\skills\openmotion,Unspecified locally,Cloud Streamable HTTP MCP skill; requires OAuth 2.1 or om_pat_*
+hyperframes,hyperframes,VERIFIED,heygen-com,https://github.com/heygen-com/hyperframes.git,%USERPROFILE%\.agents\skills\hyperframes,Unspecified locally,HTML-to-video contract; CLI v0.10.27 verified via plugin-cli.mjs
+hyperframes-cli,hyperframes-cli,VERIFIED,heygen-com,https://github.com/heygen-com/hyperframes.git,%USERPROFILE%\.agents\skills\hyperframes-cli,Unspecified locally,CLI loop for lint/check/snapshot/timeline/render
+hyperframes-registry,hyperframes-registry,VERIFIED,heygen-com,https://github.com/heygen-com/hyperframes.git,%USERPROFILE%\.agents\skills\hyperframes-registry,Unspecified locally,~450 blocks & components; add requires network
+media-use,media-use,VERIFIED,heygen-com,https://github.com/heygen-com/hyperframes.git,%USERPROFILE%\.agents\skills\media-use,Unspecified locally,HeyGen catalog/credits or local tools; whisper-cpp/Kokoro/MusicGen not installed
+reverse-any-video,reverse-any-video,VERIFIED,heygen-com,https://github.com/heygen-com/hyperframes.git,%USERPROFILE%\.agents\skills\reverse-any-video,Unspecified locally (Pro),Requires HyperFrames Pro account at runtime
+style-sampling,style-sampling,VERIFIED,heygen-com,https://github.com/heygen-com/hyperframes.git,%USERPROFILE%\.agents\skills\style-sampling,Unspecified locally (Pro),5 Pro templates; requires HyperFrames Pro account at runtime
+figma,figma,VERIFIED,heygen-com,https://github.com/heygen-com/hyperframes.git,%USERPROFILE%\.agents\skills\figma,Unspecified locally,Requires FIGMA_TOKEN in shell or .env at runtime
+remotion-to-hyperframes,remotion-to-hyperframes,VERIFIED,heygen-com,https://github.com/heygen-com/hyperframes.git,%USERPROFILE%\.agents\skills\remotion-to-hyperframes,Unspecified locally,Includes lint_source.py and 4-tier test corpus
+slideshow,slideshow,VERIFIED,heygen-com,https://github.com/heygen-com/hyperframes.git,%USERPROFILE%\.agents\skills\slideshow,Unspecified locally,Live presenter deck via hyperframes present; never render to MP4
